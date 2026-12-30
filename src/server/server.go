@@ -37,6 +37,7 @@ type FeedIngestor interface {
 }
 
 type Server struct {
+	Version  string
 	Addr     string
 	BasePath string
 

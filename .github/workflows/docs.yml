@@ -16,6 +16,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.repository == 'nkanaev/yarr'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

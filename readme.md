@@ -1,5 +1,10 @@
 # yarr
 
+This fork tracks [nkanaev/yarr](https://github.com/nkanaev/yarr) and adds an
+authenticated [MCP HTTP endpoint](doc/content/configuration/mcp.en.md) at `/mcp`.
+The MCP tools are adapted from [sroberts/yarr](https://github.com/sroberts/yarr)
+to the current upstream storage, authentication and feed-ingestion interfaces.
+
 **yarr** (yet another rss reader) is a web-based feed aggregator.
 
 ![screenshot](etc/promo.png)

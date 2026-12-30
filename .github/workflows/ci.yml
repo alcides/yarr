@@ -9,7 +9,7 @@ jobs:
 
   build-docker:
     needs: test
-    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/master'
+    if: github.repository == 'nkanaev/yarr' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/master')
     uses: ./.github/workflows/build-docker.yml
     secrets: inherit
 
